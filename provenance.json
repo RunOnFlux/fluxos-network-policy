@@ -1,6 +1,6 @@
 {
-  "seq": 25,
-  "issued_at": "2026-11-15T10:58:35.711Z",
+  "seq": 26,
+  "issued_at": "2026-11-28T11:54:18.212Z",
   "public_key": "c31930ec386a49f31321851766d93bcb90bf269cd15bec7a329155a4d79ea380",
   "documents": {
     "blocklist": "513 entries",
@@ -9,7 +9,8 @@
     "tamperingblockednodes": "46 entries",
     "enterprisenodes": "2 keys",
     "cputhrottleexempt": "42 entries",
-    "unpaidallowances": "3 keys"
+    "unpaidallowances": "3 keys",
+    "containerdos": "0 keys"
   },
   "artifacts": {
     "iplocation.bin.gz": {
