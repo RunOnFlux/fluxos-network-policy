@@ -21,6 +21,7 @@ default branch.
 | `cputhrottleexempt.json` | games-hub game servers the CPU throttle leaves at their full specified cpu | array of lowercase app name prefixes |
 | `unpaidallowances.json` | how many unpaid app messages a node takes from one client and from one admitting operator, and the submitter ranges granted a client cap of their own | object of two caps and an array of submitter entries |
 | `containerdos.json` | whether a node running inside a container is held in DOS | `true` or `false` |
+| `udpportdos.json` | whether an app port that does not answer over UDP counts toward the port-check DOS | `true` or `false` |
 | `iplocation.bin.gz` | the IP → (organisation, country, region) table placement uses to count fault domains | generated binary artifact, see below |
 
 ### `blocklist.json`
@@ -148,6 +149,20 @@ any value other than `true`, and a policy it has not verified, as `false`.
 
 Read by the FluxOS release that carries RunOnFlux/flux#1919. Releases before it ignore the
 document, so it can merge before that release ships.
+
+### `udpportdos.json`
+
+Each pass of a node's port check tests a port from outside over TCP and over UDP. A UDP failure is
+confirmed only when two peers in turn hear nothing on that port. Every confirmed result sets
+`udp` in the node's `/flux/health` to `ok` or `degraded`.
+
+`true` counts a confirmed UDP failure toward the port-check DOS exactly as a TCP failure counts,
+and the DOS message lists the port under `No answer over UDP`. `false` counts none: the node logs
+the failure as reported in health, not counted, and `/flux/health` still shows `udp: degraded`. A
+node treats any value other than `true`, and a policy it has not verified, as `false`.
+
+Read by the FluxOS release that carries RunOnFlux/flux#1881 (8.22.0). Releases before it ignore
+the document.
 
 ### `blockedrepositories.json` is generated
 

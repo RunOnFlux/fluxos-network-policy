@@ -55,6 +55,7 @@ const DOCUMENTS = [
   'cputhrottleexempt',
   'unpaidallowances',
   'containerdos',
+  'udpportdos',
 ];
 
 // Named by hash rather than carried by value, for size. Republished under a content-derived
