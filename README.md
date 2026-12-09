@@ -455,6 +455,29 @@ signal to delete one both arrive in the same place, once a month.
 A stale entry never fails CI. It is inert by definition, and blocking an unrelated policy merge on
 somebody else's tidy-up is the rule that gets bypassed.
 
+### Reviewing the monthly baseline
+
+Compare the PR's `data/iplocation-build-report.json` with the one on `main` before merging:
+
+- **`sources`**: every registry serial and the DB-IP month must be newer than `main`'s. An older
+  serial means a stale `.cache/` went into the build.
+- **`validation`**: country agreement near `expectedAgreement`, and region agree/disagree counts
+  close to last month's.
+- **`validation.disagreementBlocks`**: every block not on last month's list is a candidate override.
+  Find the fleet nodes inside it and measure from one before writing an entry:
+  - the node's address must be on the host (`hostname -I`). A node behind a private address or a
+    tunnel self-reports its exit's location, which cannot be measured from it: leave the block.
+  - a node whose `/flux/info` geolocation names a different IP reports that IP, not the block: leave it.
+  - otherwise the first carrier hop (`tracepath -n`, named by reverse DNS) and round-trip times to
+    known sites (`sbg.proof.ovh.net`, `hel1-speed.hetzner.com`, `fsn1-speed.hetzner.com`) place it.
+    The RIR record's country is evidence only where the holder registers per site.
+- **`overrides`**: delete every entry the report marks `noop`.
+- **`overlaps`**: each names two registries listing the same range, usually a transfer one registry
+  has not caught up with; only the holder token of that range is affected.
+
+An override added after the build needs a rebuild: rerun the baseline workflow with `--ref` on the
+branch carrying it.
+
 ## Changing policy
 
 To block something, add an entry to `blocklist.json` and run
