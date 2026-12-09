@@ -3076,5 +3076,17 @@
     "value": "openclawpro1793300134853",
     "reason": "Mass-registered free trial apps",
     "added": "2026-10-29"
+  },
+  {
+    "kind": "image",
+    "value": "holdroot/proxymsg-agent",
+    "reason": "Bandwidth-resale proxy (a DataImpulse client) that disguises its process and deletes its own files; ToS 6(r)",
+    "added": "2026-12-09"
+  },
+  {
+    "kind": "owner",
+    "value": "1Hq7saRu7mscaBBu75bg7EzsVbGm1NvU5k",
+    "reason": "Bandwidth-resale proxy (a DataImpulse client) that disguises its process and deletes its own files; ToS 6(r)",
+    "added": "2026-12-09"
   }
 ]
