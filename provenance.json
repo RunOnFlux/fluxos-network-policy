@@ -1,10 +1,10 @@
 {
-  "seq": 29,
-  "issued_at": "2026-12-08T05:37:26.587Z",
+  "seq": 30,
+  "issued_at": "2026-12-09T14:31:24.676Z",
   "public_key": "c31930ec386a49f31321851766d93bcb90bf269cd15bec7a329155a4d79ea380",
   "documents": {
-    "blocklist": "513 entries",
-    "blockedrepositories": "294 entries",
+    "blocklist": "315 entries",
+    "blockedrepositories": "296 entries",
     "vettedrepositories": "0 entries",
     "tamperingblockednodes": "46 entries",
     "enterprisenodes": "2 keys",
@@ -15,9 +15,9 @@
   },
   "artifacts": {
     "iplocation.bin.gz": {
-      "file": "iplocation-22c46329cf7aec68100f60d5b89fc2fffcd76889b7b536c38508c72969eb3bd0.bin.gz",
-      "sha256": "22c46329cf7aec68100f60d5b89fc2fffcd76889b7b536c38508c72969eb3bd0",
-      "bytes": 4836164
+      "file": "iplocation-06eb4d39b47ac4460180c05311d1f7b70c861bee29a0911439177322e437f613.bin.gz",
+      "sha256": "06eb4d39b47ac4460180c05311d1f7b70c861bee29a0911439177322e437f613",
+      "bytes": 4842077
     }
   }
 }
