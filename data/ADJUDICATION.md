@@ -96,7 +96,8 @@ Re-derive the fleet view first (same joins the build makes): the deterministic
 node list crossed with `stats.runonflux.io/fluxinfo?projection=geolocation,ip`,
 filtered into the block's range. Remember the fleet side is ip-api vocabulary —
 it speaks retired region codes for Norway and can be plain wrong for hoster
-ranges; it is one witness, not ground truth.
+ranges; it is one witness, not ground truth. A node whose geolocation names an IP
+other than its own reports that address, not the block: it is no witness for it.
 
 ## Entry mechanics
 
@@ -104,15 +105,20 @@ ranges; it is one witness, not ground truth.
   CIDR-aligned must be decomposed into its minimal exact CIDR set — one entry per
   CIDR, never rounded wider than the row: an override asserts only what was
   examined.
-- Country disputes: set `country`, omit `region` — a block in the wrong country
-  has a meaningless vendor region, and omitting clears it.
+- Country disputes: set `country`, and `region` only when the evidence names the
+  site (a carrier hop or reference host that decodes to one); otherwise omit
+  `region` — a block in the wrong country has a meaningless vendor region, and
+  omitting clears it.
 - Same-country region disputes: set `region` only.
 - `evidence` states the concrete finding with its source, so the entry can be
   re-examined without redoing the work. `added` is the entry date.
 
 ## Verify before merging
 
-Rebuild (`node scripts/build-iplocation.js`) and require: every new entry
+Rebuild (`node scripts/build-iplocation.js` with an empty `.cache/`, or rerun the
+baseline workflow with `--ref` on the branch carrying the entries) and require:
+every `sources` serial and the DB-IP month newer than `main`'s report, since an
+older one means a stale cache went into the build; every new entry
 `noop: false` with plausible `rowsTouched`; the corrected pairs leave the
 disagreement tables; country agreement moves by exactly the corrected node count;
 `node scripts/validate.js` exits 0 with no retirement warnings. Then PR — the
@@ -126,3 +132,7 @@ fleet later disagrees with is re-examined — blocks do occasionally re-home, an
 the ledger must never outlive its evidence. Agreement percentage is a proxy
 metric: adjudicated-and-classified is the real target, and leaving a
 fleet-wrong or undecidable block unentered is a correct outcome, not a failure.
+
+An `overlaps` line names two registries listing the same range, usually a
+transfer one of them has not caught up with. Only that range's organisation
+token is affected; location comes from DB-IP either way.

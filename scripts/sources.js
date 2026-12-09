@@ -22,10 +22,31 @@ const DBIP_BASE = 'https://download.db-ip.com/free/dbip-city-lite-';
 const FETCH_TIMEOUT_MS = 120000;
 const DOWNLOAD_TIMEOUT_MS = 900000;
 
+const FETCH_ATTEMPTS = 5;
+const FETCH_RETRY_BASE_MS = 5000;
+
+// A registry's server can refuse or drop connections for seconds at a time, and
+// that must not cost the month's baseline. A connection failure or a 5xx is
+// retried with a growing pause; any other HTTP answer is final. Errors carry the
+// underlying cause.
 async function fetchText(url) {
-  const response = await fetch(url, { signal: AbortSignal.timeout(FETCH_TIMEOUT_MS), redirect: 'follow' });
-  if (!response.ok) throw new Error(`${url}: HTTP ${response.status}`);
-  return response.text();
+  for (let attempt = 1; ; attempt += 1) {
+    let failure;
+    try {
+      // eslint-disable-next-line no-await-in-loop
+      const response = await fetch(url, { signal: AbortSignal.timeout(FETCH_TIMEOUT_MS), redirect: 'follow' });
+      if (response.ok) return response.text();
+      if (response.status < 500) throw new Error(`${url}: HTTP ${response.status}`);
+      failure = `HTTP ${response.status}`;
+    } catch (error) {
+      if (error.message.startsWith(`${url}: HTTP`)) throw error;
+      failure = error.cause ? `${error.message} (${error.cause.code || error.cause.message})` : error.message;
+    }
+    if (attempt === FETCH_ATTEMPTS) throw new Error(`${url}: ${failure} after ${attempt} attempts`);
+    process.stderr.write(`${url}: ${failure}, attempt ${attempt} of ${FETCH_ATTEMPTS}; retrying\n`);
+    // eslint-disable-next-line no-await-in-loop
+    await new Promise((resolve) => { setTimeout(resolve, FETCH_RETRY_BASE_MS * attempt); });
+  }
 }
 
 async function fetchJson(url) {

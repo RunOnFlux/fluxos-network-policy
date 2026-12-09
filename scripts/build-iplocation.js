@@ -49,7 +49,9 @@ const RIRS = [
   { registry: 'arin', url: 'https://ftp.arin.net/pub/stats/arin/delegated-arin-extended-latest' },
   { registry: 'apnic', url: 'https://ftp.apnic.net/stats/apnic/delegated-apnic-extended-latest' },
   { registry: 'lacnic', url: 'https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-extended-latest' },
-  { registry: 'afrinic', url: 'https://ftp.afrinic.net/pub/stats/afrinic/delegated-afrinic-extended-latest' },
+  // RIPE's mirror of AFRINIC's file, same bytes and serial: AFRINIC's own server
+  // does not accept connections from GitHub's runners within fetch's 10 s limit.
+  { registry: 'afrinic', url: 'https://ftp.ripe.net/pub/stats/afrinic/delegated-afrinic-extended-latest' },
 ];
 
 const NODELIST_URL = 'https://api.runonflux.io/daemon/viewdeterministiczelnodelist';
