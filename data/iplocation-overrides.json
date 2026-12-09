@@ -17,21 +17,21 @@
     "range": "65.21.165.56/29",
     "country": "FI",
     "region": "FI-18",
-    "evidence": "Fleet node 65.21.165.174 self-reports FI (Uusimaa). Measured from the node on 2026-12-09: 0.37 ms to hel1-speed.hetzner.com (Helsinki) against 34 ms to fsn1-speed.hetzner.com (Falkenstein). RIPE inetnum 65.21.0.0 - 65.21.255.255 (Hetzner Online GmbH) says FI. DB-IP 2026-12 says DE for 65.21.165.56-191; this entry and its two siblings cover exactly that row.",
+    "evidence": "Fleet node 65.21.165.174 self-reports FI (Uusimaa). Measured from the node on 2026-12-09: uplink untunnelled (FluxOS uplink tunnel none, MTU 1500, 0.023 ms to its router); 0.37 ms to hel1-speed.hetzner.com (Hetzner Helsinki) against 34 ms to fsn1-speed.hetzner.com (Falkenstein). RIPE inetnum 65.21.0.0 - 65.21.255.255 (Hetzner Online GmbH) says FI. DB-IP 2026-12 says DE for 65.21.165.56-191; this entry and its two siblings are that row's exact CIDR set.",
     "added": "2026-12-09"
   },
   {
     "range": "65.21.165.64/26",
     "country": "FI",
     "region": "FI-18",
-    "evidence": "Fleet node 65.21.165.174 self-reports FI (Uusimaa). Measured from the node on 2026-12-09: 0.37 ms to hel1-speed.hetzner.com (Helsinki) against 34 ms to fsn1-speed.hetzner.com (Falkenstein). RIPE inetnum 65.21.0.0 - 65.21.255.255 (Hetzner Online GmbH) says FI. DB-IP 2026-12 says DE for 65.21.165.56-191; this entry and its two siblings cover exactly that row.",
+    "evidence": "Fleet node 65.21.165.174 self-reports FI (Uusimaa). Measured from the node on 2026-12-09: uplink untunnelled (FluxOS uplink tunnel none, MTU 1500, 0.023 ms to its router); 0.37 ms to hel1-speed.hetzner.com (Hetzner Helsinki) against 34 ms to fsn1-speed.hetzner.com (Falkenstein). RIPE inetnum 65.21.0.0 - 65.21.255.255 (Hetzner Online GmbH) says FI. DB-IP 2026-12 says DE for 65.21.165.56-191; this entry and its two siblings are that row's exact CIDR set.",
     "added": "2026-12-09"
   },
   {
     "range": "65.21.165.128/26",
     "country": "FI",
     "region": "FI-18",
-    "evidence": "Fleet node 65.21.165.174 self-reports FI (Uusimaa). Measured from the node on 2026-12-09: 0.37 ms to hel1-speed.hetzner.com (Helsinki) against 34 ms to fsn1-speed.hetzner.com (Falkenstein). RIPE inetnum 65.21.0.0 - 65.21.255.255 (Hetzner Online GmbH) says FI. DB-IP 2026-12 says DE for 65.21.165.56-191; this entry and its two siblings cover exactly that row.",
+    "evidence": "Fleet node 65.21.165.174 self-reports FI (Uusimaa). Measured from the node on 2026-12-09: uplink untunnelled (FluxOS uplink tunnel none, MTU 1500, 0.023 ms to its router); 0.37 ms to hel1-speed.hetzner.com (Hetzner Helsinki) against 34 ms to fsn1-speed.hetzner.com (Falkenstein). RIPE inetnum 65.21.0.0 - 65.21.255.255 (Hetzner Online GmbH) says FI. DB-IP 2026-12 says DE for 65.21.165.56-191; this entry and its two siblings are that row's exact CIDR set.",
     "added": "2026-12-09"
   },
   {
@@ -79,7 +79,7 @@
     "range": "81.17.96.0/21",
     "country": "FR",
     "region": "FR-GES",
-    "evidence": "Fleet node 81.17.97.108 self-reports FR (Grand Est). Measured from the node on 2026-12-09: uplink untunnelled (public address on the host, path MTU 1500); first carrier hop laut-b2-link.ip.twelve99.net, Arelion's Lauterbourg router, at 2.7 ms. Contabo's RIPE object says DE, the country Contabo registers for its Lauterbourg and Seattle ranges alike, so it names the registrant rather than the site. DB-IP 2026-12 says DE.",
+    "evidence": "Fleet node 81.17.97.108 self-reports FR (Grand Est). Measured from the node on 2026-12-09: uplink untunnelled (FluxOS uplink tunnel none, MTU 1500, 0.068 ms to its router); first carrier hop laut-b2-link.ip.twelve99.net, Arelion's Lauterbourg router, at 2.7 ms. Contabo's RIPE object says DE, the country Contabo registers for its Lauterbourg and Seattle ranges alike, so it names the registrant rather than the site. DB-IP 2026-12 says DE.",
     "added": "2026-12-09"
   },
   {
