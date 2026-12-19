@@ -1,6 +1,6 @@
 {
-  "seq": 30,
-  "issued_at": "2026-12-09T14:31:24.676Z",
+  "seq": 31,
+  "issued_at": "2026-12-19T17:23:55.326Z",
   "public_key": "c31930ec386a49f31321851766d93bcb90bf269cd15bec7a329155a4d79ea380",
   "documents": {
     "blocklist": "315 entries",
@@ -8,7 +8,7 @@
     "vettedrepositories": "0 entries",
     "tamperingblockednodes": "46 entries",
     "enterprisenodes": "2 keys",
-    "cputhrottleexempt": "43 entries",
+    "cputhrottleexempt": "44 entries",
     "unpaidallowances": "3 keys",
     "containerdos": "0 keys",
     "udpportdos": "0 keys"
