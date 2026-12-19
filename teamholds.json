@@ -1,0 +1,30 @@
+{
+  "cpu-wrong-results": {
+    "message": "This node's host CPU returns wrong results for vector arithmetic, so the apps placed on it crash or corrupt their data. This is usually an overclock or undervolt (PBO, Curve Optimizer); return the CPU to stock settings, or replace it.",
+    "contact": "https://discord.gg/runonflux",
+    "untilHeight": 3476620,
+    "outOfService": false,
+    "match": {
+      "collateral": [
+        "e7fa3c6237b896d5c7a2f2b16e048d7396565a5bfb185b46391051ea34b7c669:0",
+        "c8d5bcc62c54ca53c2ceb0aca1fc549b2e68559d3889828f0d1ff2965120ed84:0",
+        "578bed1e2dc309b5e9a1d19192ef6b3e562f5bc91c7b740b0edabc1573e691c1:0"
+      ]
+    }
+  },
+  "line-packet-loss": {
+    "message": "This node's internet line loses most of the packets sent to it, so the apps placed on it cannot serve their users. The loss starts at your internet provider, past your router.",
+    "contact": "https://discord.gg/runonflux",
+    "untilHeight": 3476620,
+    "outOfService": false,
+    "match": {
+      "collateral": [
+        "e5c4b363e7b6403b06b3fdfb4411a2deba1ef9414fd9c5da84388f6c962966a9:0",
+        "04809c3e408e84b31ebcdc225b7ef327b65e2140102b7663b4fc962c29105f01:0",
+        "6139907a45e212bf9f0c660a1b53bc1e2d58544a352795769dbe4cf467f327ca:0",
+        "da10df3d0e900ebdd2f1003ba1581981d279025ec38b23f9528bd2d8e30589f3:0",
+        "e87cce5b9a3cd6f229de5b368467f508e95f449928a4a5aa2df1ce4ba5217f32:0"
+      ]
+    }
+  }
+}

@@ -22,6 +22,7 @@ default branch.
 | `unpaidallowances.json` | how many unpaid app messages a node takes from one client and from one admitting operator, and the submitter ranges granted a client cap of their own | object of two caps and an array of submitter entries |
 | `containerdos.json` | whether a node running inside a container is held in DOS | `true` or `false` |
 | `udpportdos.json` | whether an app port that does not answer over UDP counts toward the port-check DOS | `true` or `false` |
+| `teamholds.json` | groups of nodes the Flux team holds, each with what is wrong and where the operator reaches the team | object of group name → group |
 | `iplocation.bin.gz` | the IP → (organisation, country, region) table placement uses to count fault domains | generated binary artifact, see below |
 
 ### `blocklist.json`
@@ -163,6 +164,49 @@ node treats any value other than `true`, and a policy it has not verified, as `f
 
 Read by the FluxOS release that carries RunOnFlux/flux#1881 (8.22.0). Releases before it ignore
 the document.
+
+### `teamholds.json`
+
+Each group names nodes the Flux team holds, and tells their operators why:
+
+```json
+{
+  "line-packet-loss": {
+    "message": "This node's internet line loses most of the packets sent to it, so the apps placed here cannot serve their users.",
+    "contact": "https://discord.gg/runonflux",
+    "untilHeight": 2310000,
+    "match": { "collateral": ["<txhash>:<index>", "<txhash>:<index>"] }
+  }
+}
+```
+
+| field | meaning |
+|---|---|
+| `message` | what is wrong, for the operator; 1 to 500 characters |
+| `contact` | where the operator reaches the team; an `https://` link |
+| `untilHeight` | the chain height at which the group stops holding |
+| `outOfService` | `true` takes the nodes out of service at once; `false`, or no field, leaves them in service |
+| `match` | one or more of `collateral` (`txhash:index`), `ip` (IPv4), `cidr` (IPv4, no wider than `/16`) |
+
+A group names only nodes the team has measured with the fault, each by its collateral. An `ip`
+names a host whose every collateral was measured; a `cidr` names a line shown faulty upstream of
+every node in it, each of them measured. The nodes `scripts/teamholds-reach.js` lists for a group
+are the nodes measured, and no others.
+
+A node a group names, by what fluxd lists for it, takes no new apps and hands the apps it holds
+back to the network, each only once another copy of it is safe, and stays in service. Its watchdog
+alerts its operator with the message and the contact, warning that it will be taken out of service
+if it is not put right, and again every day. Setting `outOfService: true` on the group takes its
+nodes out of service at once, with any app they still hold. A group that leaves the document, or
+whose height the chain reaches, releases its nodes.
+
+The repository is public: a message names the fault, never a customer, an app, or how to exploit
+anything. `node scripts/teamholds-reach.js` lists the nodes each group names on the network now
+and fails on a height at or below the tip, or more than 259,200 blocks (90 days) above it; the
+`validate` workflow runs it on every change. A node ignores a group `validate.js` refuses, and keeps
+the others.
+
+Read by the FluxOS release that carries RunOnFlux/flux#1994. Releases before it ignore the document.
 
 ### `blockedrepositories.json` is generated
 
