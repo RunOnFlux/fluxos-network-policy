@@ -98,7 +98,11 @@
     "outOfService": false,
     "match": {
       "collateral": [
-        "3169f6198807ec48dc6cd2cab0fdfe13d99be1669482854736bcf00f3c639bf9:0"
+        "3169f6198807ec48dc6cd2cab0fdfe13d99be1669482854736bcf00f3c639bf9:0",
+        "4ef360e2d2ffc82ccade7152e02f884f98cd97b505c03dccffb22fcd884035c1:0",
+        "99b3ca835a6960bc689d35b1ca4337b2df13640eb0a80912fb0b35815d17f180:0",
+        "ad96e2fe86be887030958e0a222abab33f7a5bb4ef99d6b3162a9a21bc99ee4d:0",
+        "ce1c4fd7abce389acb627e34c39179891695c9e8fc1bfae830e0df50e693cb53:0"
       ]
     }
   }
