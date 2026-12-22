@@ -1,0 +1,109 @@
+{
+  "cpu-wrong-results": {
+    "message": "This node's host CPU returns wrong results for vector arithmetic, so the apps placed on it crash or corrupt their data. This is usually an overclock or undervolt (PBO, Curve Optimizer); return the CPU to stock settings, or replace it.",
+    "contact": "https://discord.gg/runonflux",
+    "untilHeight": 3476620,
+    "outOfService": false,
+    "match": {
+      "collateral": [
+        "e7fa3c6237b896d5c7a2f2b16e048d7396565a5bfb185b46391051ea34b7c669:0",
+        "c8d5bcc62c54ca53c2ceb0aca1fc549b2e68559d3889828f0d1ff2965120ed84:0",
+        "578bed1e2dc309b5e9a1d19192ef6b3e562f5bc91c7b740b0edabc1573e691c1:0"
+      ]
+    }
+  },
+  "line-packet-loss": {
+    "message": "This node's internet line loses most of the packets sent to it, so the apps placed on it cannot serve their users. The loss starts at your internet provider, past your router.",
+    "contact": "https://discord.gg/runonflux",
+    "untilHeight": 3476620,
+    "outOfService": false,
+    "match": {
+      "collateral": [
+        "02985ff9e4c6e96a2087245f97d8f2c0a53c5ccd0c2f842665e25626ad7faf21:0",
+        "03ed37519d35ceb191c64442849d9e58dc03fd86e282b181d280886df0b1a919:0",
+        "04809c3e408e84b31ebcdc225b7ef327b65e2140102b7663b4fc962c29105f01:0",
+        "065c72302f90e7ed1737846a11a88714813e0c5ede2ed65625f909462c3a4f82:0",
+        "10aa6a6151b62907e7b02fd7a505ae43dccd18db52d4c074aca01ed0703f9c37:0",
+        "1997f336dc288f4c1306010b95e58b0a1d4e404935161c0953bb8c2497682c1e:0",
+        "1b22fe3d9e4d77bd3c219a0d35574e83d2b37a7225f70a0e41b9ae35c9411373:0",
+        "1fc28c87ab4d39e39c9ae6fab199cdafe4057ed57873fb50dbc4abf077ce90f2:0",
+        "24299b6792a7871cf13e8fd2cc4bb409351040ff6810cac4a733ccfe24af4933:0",
+        "2845c5ed6a6979b396f1c6bd821c176437f0b5f3f8d08f768e8a741b8b411d93:0",
+        "2ff89b5b16e5134228ef79948e4ad72e1903c3d082bf00de338b5b213df0cd9c:0",
+        "30ad5340b582781f3c9c5e06676d23f30f98adef82ce8f7031beb55d8328cb51:0",
+        "3175b0c2eaea625b5484ec216403e71fe5a2729c81ab834e9ace23d200896f4a:0",
+        "33847a42e3c71e50a0be64a8a2a43d2e179f6790a7c8682ac413772dbdb27afd:0",
+        "36a1f33908027bf0e73fdb88e5d13524452d2419c6e1a94cd325b064d2c5d82e:0",
+        "3fdc07110cf72a9bd1769761a337ebedae75c05e661a4ff4b43c6de6fb03eb38:0",
+        "44cd1efd783293c5508d7c6b3be017d4ab46de59b1eaffbbbba00aef27c76162:0",
+        "5185e560457df9c39ac899d44cdd1ec115598ca83e46571e43a61d94ac79a225:0",
+        "52fecb36006f132a9fddb72b18d844ec76070fe80adbc9d1e37e3a47f227f238:0",
+        "5405303656a011f80a2c7f328841ca5d9e3d986f85c00b60115ab173a42b435c:0",
+        "560a2194c1cdb280f4a56670f5ada60d0ee1345d3b1dba0f34b42a7db1c492e5:0",
+        "5aef0337b0104b560a0b4d1e550001b198c2efdecb3c46d3b06fb24303d8219d:0",
+        "5da0f5729363ae3fc84b24bc0ec22c811bc344f838f089ef822de1107ab905e6:0",
+        "6139907a45e212bf9f0c660a1b53bc1e2d58544a352795769dbe4cf467f327ca:0",
+        "6a7bce0fb5433551f8b1b89d7063307ee93fa2a32f03361cc05d9c4f9e7e3009:0",
+        "6ab25a7048b42a7a346de2dc9b9137b8159af00da6609a632c5a07a5f97453a7:0",
+        "6bff0f7bc20491b9796d0e19f90ef793aa69ebc6bd8a800dbf23f94bd1ac8323:0",
+        "73c9e52159b79fceca05d1147d1b264704f3bb9185a961a6edbd2304aac09ce5:0",
+        "7a96386e4e1a6d511a1ce7ff53e37c1676e000d18add5ef75cfeee984afef508:0",
+        "7da98f4b82e515611049b6072a55fc1c02c6609c7fda4552dded2e3b6d7b8bbc:0",
+        "7dd74ac46f0a4465dc5fd68bc9bc45294af89adc0068d4ae8696ac41950f627e:0",
+        "802595a32979307e6d4151ad50d38ad360d59b08ac7dace2e6463fb118e4632a:0",
+        "85bdbc26cd8814902d6e64b2dab62283ffc13714bd16fba834632371d76b6104:0",
+        "8711dcfb8abdede868354e538fe26e828eb85de353805d3d76eb9f879a4d6a93:0",
+        "898f18b8b606204be07615591d4725c0d80f42e324a6158a342ec857ac676b5f:0",
+        "8b9ab8639f349975f5a970f6004ed74e99df41558b422cb3c6ec116e84b88adb:0",
+        "a22a6382d2928726cd7afd4fd1ba2401914befd2d31be7977cacb5880dfbccf2:0",
+        "addc6cbe6e9716fc744ee072c3d09c2325cf73e00512e3b9824a52553482d1d7:0",
+        "af7260e0210fa3a785bae21e7302839d744796468b9a9ed744241b43dca5532f:0",
+        "b1e3cca4f9f1fbf5cfcb32a1687d06c99ffd69cac237eedf2ef1652b277db70c:0",
+        "b4da42c990899d667de91c61205f1f8e7482e9fcdd6990ce73c4c1bbb08ab209:0",
+        "ba2b8c8db455229cfc6e33e544fc1eb4ad69c301f57a757ae0917254ffc9a79d:0",
+        "babb87079cf8336e0ace763104b0fb3b38662213ddf75b4bd576590cc34d5456:0",
+        "bb18f2b5e303be6bb108b8f519d85e4ba1a4708f68e60ff0cc36383ba342795d:0",
+        "c010b3e8026d6d981a83bb8dd00ccc0431d696444a1c8d1a87913c44a81e42d4:0",
+        "c7a11e5b763aa76a7385b356063e8f3754e75134b0112f589ed254296e36ce60:0",
+        "d2e98b5ff55e766f55972dd4eae103bf8f43074a271fe97d6ea3f90429c3cf5d:0",
+        "d5b883fcc292b9b193b36095daf79e4ebd5cce5bcd3ae0ea837d063ac7687973:0",
+        "da10df3d0e900ebdd2f1003ba1581981d279025ec38b23f9528bd2d8e30589f3:0",
+        "da72a5fb4afcecf5a3292c8bbdcd02e3b48e18c6b8fe82eca7a02e02536fb9cc:0",
+        "dac284a20d62af33122e97e6e88b9bd84d912a00c26b158f5394314c0e241349:0",
+        "db516b5ee24fe3313a85907f962ce8db860994e0b7a7f0bd733348abe32e97fc:0",
+        "df029bca6feb5aaf1ffa12ad72f503dfbdd2a00b0857e5eaa318431824ff82d9:0",
+        "dfb4fccbc8550266e5ee6fabbaf93b140ed906e4f94b52a873c4267c20e5ce81:0",
+        "e1ffa5f66260ac95af3581172b4f0e93e4369689165a67f3e837ff7eae5118d1:0",
+        "e2120e6390cd4b338ef0863dd84223e989319c00fa8ddc904453ffc74f641748:0",
+        "e2190edb93758d5591bcb938a3f6ede74b7aec92ac8cc44df5e51e909e361b8e:0",
+        "e5c4b363e7b6403b06b3fdfb4411a2deba1ef9414fd9c5da84388f6c962966a9:0",
+        "e7db0874e603061ba1621eaca8408d0d3c1aed8f052141965bb7b258a544974b:0",
+        "e83322232bbad5321e5f2f2386c78d43f8cd8a7a0cf7c7bccbd133a311886ea6:0",
+        "e87cce5b9a3cd6f229de5b368467f508e95f449928a4a5aa2df1ce4ba5217f32:0",
+        "eaf907c719a3e930a240323a44c45480c59cf51e6fd4cb9c48adc49c1bcd04f9:0",
+        "ece17f1b9f73e181f41cb5db9f303c08b97d2d3c47a58fa0cc9bdcba81e3a597:0",
+        "edc6142e6bba0b8687431c0d7f75dd706e633667f999d311dd7af3afc15adf95:0",
+        "f536718df37f65df76fbc4e0650a36c7ca6289e20c2ef0806c5e6489351b2e55:0",
+        "f9c82431a12b024b1d9d915a6207d25a297a48a7e8c4b02f3c60eb427b270347:0",
+        "fb1da3b6b47aeb3ff3c41f4150fb6b3b9aa9382da3dcb6f7cdb6fec265467a64:0",
+        "fc2fa09f67ec6548d0dc72f6a9b3629a1ed562e0646d5a38f1eb7fce36803dbd:0",
+        "fdade60590e50b5ca92c5bb9ac657a5d0a89b916c9a9ee082afb515a1e27469e:0"
+      ]
+    }
+  },
+  "node-packet-loss": {
+    "message": "This node loses most of the packets it sends and receives, so the apps placed on it cannot serve their users.",
+    "contact": "https://discord.gg/runonflux",
+    "untilHeight": 3476620,
+    "outOfService": false,
+    "match": {
+      "collateral": [
+        "3169f6198807ec48dc6cd2cab0fdfe13d99be1669482854736bcf00f3c639bf9:0",
+        "4ef360e2d2ffc82ccade7152e02f884f98cd97b505c03dccffb22fcd884035c1:0",
+        "99b3ca835a6960bc689d35b1ca4337b2df13640eb0a80912fb0b35815d17f180:0",
+        "ad96e2fe86be887030958e0a222abab33f7a5bb4ef99d6b3162a9a21bc99ee4d:0",
+        "ce1c4fd7abce389acb627e34c39179891695c9e8fc1bfae830e0df50e693cb53:0"
+      ]
+    }
+  }
+}

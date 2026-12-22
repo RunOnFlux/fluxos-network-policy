@@ -56,6 +56,7 @@ const DOCUMENTS = [
   'unpaidallowances',
   'containerdos',
   'udpportdos',
+  'teamholds',
 ];
 
 // Named by hash rather than carried by value, for size. Republished under a content-derived

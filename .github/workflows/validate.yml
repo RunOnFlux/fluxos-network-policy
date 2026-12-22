@@ -21,3 +21,7 @@ jobs:
       # mistake worth failing a policy change over.
       - name: Validate policy documents
         run: node scripts/validate.js
+
+      # The nodes each team hold names, and its height against the chain's tip.
+      - name: Team holds against the network
+        run: node scripts/teamholds-reach.js

@@ -17,6 +17,7 @@ const overrides = require('./overrides');
 const orgclassOverrides = require('./orgclass-overrides');
 const blocklist = require('./blocklist');
 const unpaidAllowances = require('./unpaidallowances');
+const teamHolds = require('./teamholds');
 
 const ROOT = path.join(__dirname, '..');
 
@@ -428,6 +429,23 @@ DOCUMENTS.forEach(({ file, check, shape }) => {
   const renewBy = new Date(Date.parse(today) + SUBMITTER_RENEW_DAYS * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
   parsed.submitters.filter((entry) => entry.expires >= today && entry.expires <= renewBy)
     .forEach((entry) => console.log(`WARNING ${file}: submitter ${entry.value} expires ${entry.expires}; renew the entry or let it lapse`));
+})();
+
+(() => {
+  const file = 'teamholds.json';
+  let parsed;
+  try {
+    parsed = JSON.parse(fs.readFileSync(path.join(ROOT, file), 'utf8'));
+  } catch (error) {
+    problems.push(`${file}: not readable as JSON — ${error.message}`);
+    return;
+  }
+  const shapeProblems = teamHolds.documentProblems(parsed);
+  if (shapeProblems.length) {
+    shapeProblems.forEach((problem) => problems.push(`${file}: ${problem}`));
+    return;
+  }
+  console.log(`${file}: ok (${Object.keys(parsed).length} group(s)); scripts/teamholds-reach.js lists the nodes each names`);
 })();
 
 if (problems.length) {
